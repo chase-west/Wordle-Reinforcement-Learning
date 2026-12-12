@@ -1,0 +1,27 @@
+
+# Added by backup-to-github.ps1 (secrets/common)
+node_modules/
+__pycache__/
+.venv/
+venv/
+.conda/
+.DS_Store
+Thumbs.db
+desktop.ini
+nul
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets
+credentials*
+*.keystore
+*.jks
+service-account*.json
+*serviceAccount*.json
+client_secret*.json
+local.properties
+
+# Nested virtualenvs / git repos (added by backup-to-github.ps1)
+/.venv/

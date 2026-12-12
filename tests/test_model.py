@@ -9,9 +9,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')
 
 from model import QLearningAgent, load_model, save_model, get_feedback
 
-
-
-@pytest.fixture
+ 
 def agent():
     model_path = os.path.join(os.path.dirname(__file__), '../q_learning_model.pkl')
     return load_model(model_path)
